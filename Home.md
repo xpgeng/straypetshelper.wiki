@@ -1,6 +1,6 @@
 # Welcome to the straypetshelper wiki!
 
-[项目背景](/wiki/项目背景)
+- [项目背景](https://github.com/xpgeng/straypetshelper/wiki/%E9%A1%B9%E7%9B%AE%E8%83%8C%E6%99%AF#%E7%BC%98%E7%94%B1)
 
 ## Verison 1.0 功能
 ### 注册
